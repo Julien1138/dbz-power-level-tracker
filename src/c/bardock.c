@@ -7,10 +7,10 @@
 // y = screen_h - bardock_h + face_y_in_complete_sprite
 #if defined(PBL_PLATFORM_EMERY)
 #define EXPR_X 0
-#define EXPR_Y 63
+#define EXPR_Y 8
 #elif defined(PBL_PLATFORM_GABBRO)
 #define EXPR_X 0
-#define EXPR_Y 95
+#define EXPR_Y 40
 #elif defined(PBL_PLATFORM_CHALK)
 #define EXPR_X 0
 #define EXPR_Y 70

@@ -2,10 +2,10 @@
 
 // ── Position ──────────────────────────────────────────────────────────────────
 #if defined(PBL_PLATFORM_EMERY)
-#define CHARACTER_X 118
+#define CHARACTER_X 40
 #define CHARACTER_Y 48
 #elif defined(PBL_PLATFORM_GABBRO)
-#define CHARACTER_X 153
+#define CHARACTER_X 75
 #define CHARACTER_Y 73
 #elif defined(PBL_PLATFORM_CHALK)
 #define CHARACTER_X 88

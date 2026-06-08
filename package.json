@@ -115,127 +115,527 @@
         {
           "type": "bitmap",
           "name": "IMAGE_GOKU_STILL",
-          "file": "goku_still.png"
+          "file": "goku_still.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_GOKU_STILL",
+          "file": "goku_still_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_GOKU_SS_STILL",
-          "file": "goku_ss_still.png"
+          "file": "goku_ss_still.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_GOKU_SS_STILL",
+          "file": "goku_ss_still_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_GOKU_TO_SS_1",
-          "file": "goku_to_ss_1.png"
+          "file": "goku_to_ss_1.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_GOKU_TO_SS_1",
+          "file": "goku_to_ss_1_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_GOKU_TO_SS_2",
-          "file": "goku_to_ss_2.png"
+          "file": "goku_to_ss_2.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_GOKU_TO_SS_2",
+          "file": "goku_to_ss_2_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_GOKU_TO_SS_3",
-          "file": "goku_to_ss_3.png"
+          "file": "goku_to_ss_3.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_GOKU_TO_SS_3",
+          "file": "goku_to_ss_3_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_GOKU_STRETCHING_1",
-          "file": "goku_stretching_1.png"
+          "file": "goku_stretching_1.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_GOKU_STRETCHING_1",
+          "file": "goku_stretching_1_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_GOKU_STRETCHING_2",
-          "file": "goku_stretching_2.png"
+          "file": "goku_stretching_2.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_GOKU_STRETCHING_2",
+          "file": "goku_stretching_2_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_GOKU_STRETCHING_3",
-          "file": "goku_stretching_3.png"
+          "file": "goku_stretching_3.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_GOKU_STRETCHING_3",
+          "file": "goku_stretching_3_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_GOKU_STRETCHING_2_FLIPPED",
-          "file": "goku_stretching_2_flipped.png"
+          "file": "goku_stretching_2_flipped.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_GOKU_STRETCHING_2_FLIPPED",
+          "file": "goku_stretching_2_flipped_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_GOKU_STRETCHING_3_FLIPPED",
-          "file": "goku_stretching_3_flipped.png"
+          "file": "goku_stretching_3_flipped.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_GOKU_STRETCHING_3_FLIPPED",
+          "file": "goku_stretching_3_flipped_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_GOKU_SS_STRETCHING_1",
-          "file": "goku_ss_stretching_1.png"
+          "file": "goku_ss_stretching_1.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_GOKU_SS_STRETCHING_1",
+          "file": "goku_ss_stretching_1_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_GOKU_SS_STRETCHING_2",
-          "file": "goku_ss_stretching_2.png"
+          "file": "goku_ss_stretching_2.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_GOKU_SS_STRETCHING_2",
+          "file": "goku_ss_stretching_2_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_GOKU_SS_STRETCHING_3",
-          "file": "goku_ss_stretching_3.png"
+          "file": "goku_ss_stretching_3.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_GOKU_SS_STRETCHING_3",
+          "file": "goku_ss_stretching_3_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_GOKU_SS_STRETCHING_2_FLIPPED",
-          "file": "goku_ss_stretching_2_flipped.png"
+          "file": "goku_ss_stretching_2_flipped.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_GOKU_SS_STRETCHING_2_FLIPPED",
+          "file": "goku_ss_stretching_2_flipped_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_GOKU_SS_STRETCHING_3_FLIPPED",
-          "file": "goku_ss_stretching_3_flipped.png"
+          "file": "goku_ss_stretching_3_flipped.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_GOKU_SS_STRETCHING_3_FLIPPED",
+          "file": "goku_ss_stretching_3_flipped_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_VEGETA_STILL",
-          "file": "vegeta_still.png"
+          "file": "vegeta_still.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_VEGETA_STILL",
+          "file": "vegeta_still_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_VEGETA_SS_STILL",
-          "file": "vegeta_ss_still.png"
+          "file": "vegeta_ss_still.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_VEGETA_SS_STILL",
+          "file": "vegeta_ss_still_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_VEGETA_TO_SS_1",
-          "file": "vegeta_to_ss_1.png"
+          "file": "vegeta_to_ss_1.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_VEGETA_TO_SS_1",
+          "file": "vegeta_to_ss_1_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_VEGETA_TO_SS_2",
-          "file": "vegeta_to_ss_2.png"
+          "file": "vegeta_to_ss_2.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_VEGETA_TO_SS_2",
+          "file": "vegeta_to_ss_2_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_VEGETA_PUNCHING_1",
-          "file": "vegeta_punching_1.png"
+          "file": "vegeta_punching_1.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_VEGETA_PUNCHING_1",
+          "file": "vegeta_punching_1_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_VEGETA_PUNCHING_2",
-          "file": "vegeta_punching_2.png"
+          "file": "vegeta_punching_2.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_VEGETA_PUNCHING_2",
+          "file": "vegeta_punching_2_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_VEGETA_PUNCHING_3",
-          "file": "vegeta_punching_3.png"
+          "file": "vegeta_punching_3.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_VEGETA_PUNCHING_3",
+          "file": "vegeta_punching_3_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_VEGETA_SS_PUNCHING_1",
-          "file": "vegeta_ss_punching_1.png"
+          "file": "vegeta_ss_punching_1.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_VEGETA_SS_PUNCHING_1",
+          "file": "vegeta_ss_punching_1_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_VEGETA_SS_PUNCHING_2",
-          "file": "vegeta_ss_punching_2.png"
+          "file": "vegeta_ss_punching_2.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_VEGETA_SS_PUNCHING_2",
+          "file": "vegeta_ss_punching_2_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
           "name": "IMAGE_VEGETA_SS_PUNCHING_3",
-          "file": "vegeta_ss_punching_3.png"
+          "file": "vegeta_ss_punching_3.png",
+          "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_VEGETA_SS_PUNCHING_3",
+          "file": "vegeta_ss_punching_3_2x.png",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
         },
         {
           "type": "bitmap",
